@@ -1,0 +1,125 @@
+english,hebrew,phonetic,category
+Hello.,שלום,Shalom,Greetings & Introductions
+Good morning.,בוקר טוב,Boker tov,Greetings & Introductions
+Good afternoon.,צהריים טובים,Tzohorayim tovim,Greetings & Introductions
+Good evening.,ערב טוב,Erev tov,Greetings & Introductions
+How are you? (male),מה שלומך?,Ma shlomkha?,Greetings & Introductions
+How are you? (female),מה שלומך?,Ma shlomekh?,Greetings & Introductions
+I’m fine, thank you.,אני בסדר, תודה,Ani beseder, toda,Greetings & Introductions
+What’s your name? (male),מה שמך?,Ma shimkha?,Greetings & Introductions
+What’s your name? (female),מה שמך?,Ma shmekh?,Greetings & Introductions
+My name is ___,קוראים לי ,Kor’im li ___,Greetings & Introductions
+Nice to meet you.,נעים מאוד,Na’im me’od,Greetings & Introductions
+Goodbye.,להתראות,Lehitra’ot,Greetings & Introductions
+Please.,בבקשה,Bevakasha,Politeness
+Thank you.,תודה,Toda,Politeness
+You’re welcome.,בבקשה,Bevakasha,Politeness
+Excuse me.,סליחה,Sli’kha,Politeness
+I’m sorry (male),אני מצטער,Ani mitzta’er,Politeness
+I’m sorry (female),אני מצטערת,Ani mitzta’eret,Politeness
+No problem.,אין בעיה,Ein be’ayah,Politeness
+Yes.,כן,Ken,Politeness
+No.,לא,Lo,Politeness
+Maybe.,אולי,Ulai,Politeness
+I don’t know (male),אני לא יודע,Ani lo yode’a,Politeness
+I don’t know (female),אני לא יודעת,Ani lo yoda’at,Politeness
+I need help (male),אני צריך עזרה,Ani tsarikh ezra,Basic Needs
+I need help (female),אני צריכה עזרה,Ani tzrikha ezra,Basic Needs
+I’m hungry (male),אני רעב,Ani ra’ev,Basic Needs
+I’m hungry (female),אני רעבה,Ani re’eva,Basic Needs
+I’m thirsty (male),אני צמא,Ani tsame,Basic Needs
+I’m thirsty (female),אני צמאה,Ani tsme’a,Basic Needs
+I’m tired (male),אני עייף,Ani ayef,Basic Needs
+I’m tired (female),אני עייפה,Ani ayefa,Basic Needs
+I’m sick (male),אני חולה,Ani kholeh,Basic Needs
+I’m sick (female),אני חולה,Ani khola,Basic Needs
+I’m lost (male),אני אבוד,Ani avud,Basic Needs
+I’m lost (female),אני אבודה,Ani avuda,Basic Needs
+I need water (male/female),אני צריך מים / אני צריכה מים,Ani tsarikh mayim / Ani tzrikha mayim,Basic Needs
+I need a doctor (male/female),אני צריך רופא / אני צריכה רופא,Ani tsarikh rofe / Ani tzrikha rofe,Basic Needs
+I need a bathroom (male/female),אני צריך שירותים / אני צריכה שירותים,Ani tsarikh sherutim / Ani tzrikha sherutim,Basic Needs
+I need medicine (male/female),אני צריך תרופות / אני צריכה תרופות,Ani tsarikh trufot / Ani tzrikha trufot,Basic Needs
+Where is the bus station?,איפה תחנת אוטובוס?,Eifo tahanat autobus?,Directions & Travel
+Where is the train station?,איפה תחנת רכבת?,Eifo tahanat rakevet?,Directions & Travel
+Where is the airport?,איפה שדה תעופה?,Eifo sde te’ufa?,Directions & Travel
+Where is the hotel?,איפה מלון?,Eifo malon?,Directions & Travel
+Where is the bathroom?,איפה השירותים?,Eifo hasherutim?,Directions & Travel
+How do I get there?,איך מגיעים לשם?,Ekh magi’im le’sham?,Directions & Travel
+Is it far?,זה רחוק?,Ze rakhok?,Directions & Travel
+Left.,שמאלה,Smola,Directions & Travel
+Right.,ימינה,Yamina,Directions & Travel
+Straight ahead.,ישר,Yashar,Directions & Travel
+What time is it?,מה השעה?,Ma hasha’a?,Time & Numbers
+Today.,היום,Hayom,Time & Numbers
+Tomorrow.,מחר,Mahar,Time & Numbers
+Yesterday.,אתמול,Etmol,Time & Numbers
+Morning.,בוקר,Boker,Time & Numbers
+Night.,לילה,Laila,Time & Numbers
+Now.,עכשיו,Akshav,Time & Numbers
+Later.,אחרי כך,Acharei kakh,Time & Numbers
+One, two, three…,אחד, שניים, שלוש…,Echad, shtayim, shalosh…,Time & Numbers
+How much?,כמה?,Kama?,Time & Numbers
+How much is this?,כמה זה עולה?,Kama ze oleh?,Shopping & Money
+Too expensive.,זה יקר מדי,Ze yakar midai,Shopping & Money
+Do you have change?,יש לך עודף?,Yesh lekha osek,Shopping & Money
+Can you lower the price?,אפשר להוריד את המחיר?,Efshar lehored et hamekhir,Shopping & Money
+I want to buy this (male),אני רוצה לקנות את זה,Ani rotze liknot et ze,Shopping & Money
+I want to buy this (female),אני רוצה לקנות את זה,Ani rotza liknot et ze,Shopping & Money
+I don’t want it (male/female),אני לא רוצה,Ani lo rotze / Ani lo rotza,Shopping & Money
+Do you accept cards?,אתם מקבלים כרטיס אשראי?,Atem mekablim kartis ashrai,Shopping & Money
+Cash only?,רק מזומן?,Rak mezuman,Shopping & Money
+Where is the market?,איפה השוק?,Eifo hashuk,Shopping & Money
+That’s cheap.,זה זול,Ze zol,Shopping & Money
+I’m hungry (male/female),אני רעב / אני רעבה,Ani ra’ev / Ani re’eva,Food & Eating
+I want to eat (male/female),אני רוצה לאכול / אני רוצה לאכול,Ani rotze le’ekhol / Ani rotza le’ekhol,Food & Eating
+I want to drink (male/female),אני רוצה לשתות / אני רוצה לשתות,Ani rotze lishtot / Ani rotza lishtot,Food & Eating
+Water, please.,מים, בבקשה,Mayim, bevakasha,Food & Eating
+Tea, please.,תה, בבקשה,Te, bevakasha,Food & Eating
+Coffee, please.,קפה, בבקשה,Kafe, bevakasha,Food & Eating
+The food is delicious.,האוכל טעים,Haokhel ta’im,Food & Eating
+I don’t eat meat (male),אני לא אוכל בשר,Ani lo okhel basar,Food & Eating
+I don’t eat meat (female),אני לא אוכלת בשר,Ani lo okhelet basar,Food & Eating
+I don’t drink alcohol (male),אני לא שותה אלכוהול,Ani lo shote alkol,Food & Eating
+I don’t drink alcohol (female),אני לא שותה אלכוהול,Ani lo shota alkol,Food & Eating
+Can I have the bill?,אפשר חשבון, בבקשה?,Efshar kheshbon, bevakasha?,Food & Eating
+Where are you from? (male),מאין אתה?,Me’ayin ata?,Social & Conversation
+Where are you from? (female),מאין את?,Me’ayin at?,Social & Conversation
+I’m from ___,אני מ___,Ani me ___,Social & Conversation
+Do you speak English? (male),אתה מדבר אנגלית?,Ata medaber anglit?,Social & Conversation
+Do you speak English? (female),את מדברת אנגלית?,At medaberet anglit?,Social & Conversation
+I speak a little ___ (male/female),אני מדבר קצת ___ / אני מדברת קצת ___,Ani medaber ktzat ___ / Ani medaberet ktzat ___,Social & Conversation
+Can you repeat that? (male),אתה יכול לחזור על זה?,Ata yakhol lakhzor al ze?,Social & Conversation
+Can you repeat that? (female),את יכולה לחזור על זה?,At yekhola lakhzor al ze?,Social & Conversation
+Can you speak slowly? (male/female),אתה יכול לדבר לאט? / את יכולה לדבר לאט?,Ata yakhol ledaber le’at / At yekhola ledaber le’at,Social & Conversation
+I don’t understand (male),אני לא מבין,Ani lo mevin,Social & Conversation
+I don’t understand (female),אני לא מבינה,Ani lo mevina,Social & Conversation
+I understand (male),אני מבין,Ani mevin,Social & Conversation
+I understand (female),אני מבינה,Ani mevina,Social & Conversation
+What do you do? (male),מה אתה עושה?,Ma ata ose?,Social & Conversation
+What do you do? (female),מה את עושה?,Ma at osa?,Social & Conversation
+How old are you? (male),בן כמה אתה?,Ben kama ata?,Social & Conversation
+How old are you? (female),בת כמה את?,Bat kama at?,Social & Conversation
+Help!,עזרה!,Ezra!,Emergencies
+Call the police.,תזמין את המשטרה!,Tazmin et ha’mishtara!,Emergencies
+Call an ambulance.,תזמין אמבולנס!,Tazmin ambolans!,Emergencies
+I’m hurt (male/female),אני פצוע,Ani patsu’a,Emergencies
+It’s urgent.,זה דחוף,Ze dakhuf,Emergencies
+My phone is lost.,הטלפון שלי אבד,Ha’telefon sheli avad,Emergencies
+My bag is stolen.,התיק שלי נגנב,Ha’tik sheli nig’nav,Emergencies
+Be careful! (male),תזהר!,Tizaher!,Emergencies
+Be careful! (female),תזהרי!,Tizahari!,Emergencies
+Fire!,אש!,Esh!,Emergencies
+Stop!,עצור!,Atzor!,Emergencies
+What’s this?,מה זה?,Ma ze?,Everyday Essentials
+What does that mean?,מה משמעות זה?,Ma mashma’ut ze?,Everyday Essentials
+Where are you going? (male),לאן אתה הולך?,Le’an ata holekh?,Everyday Essentials
+Where are you going? (female),לאן את הולכת?,Le’an at holekhet?,Everyday Essentials
+I’m going home (male/female),אני הולך הביתה / אני הולכת הביתה,Ani holekh habayta / Ani holekhet habayta,Everyday Essentials
+I’m going to work (male/female),אני הולך לעבודה / אני הולכת לעבודה,Ani holekh la’avoda / Ani holekhet la’avoda,Everyday Essentials
+I’m going to school (male/female),אני הולך לבית ספר / אני הולכת לבית ספר,Ani holekh le’beit sefer / Ani holekhet le’beit sefer,Everyday Essentials
+I’m busy (male),אני עסוק,Ani asuk,Everyday Essentials
+I’m busy (female),אני עסוקה,Ani asuka,Everyday Essentials
+I’m free (male),אני פנוי,Ani panu’i,Everyday Essentials
+I’m free (female),אני פנויה,Ani pnu’ya,Everyday Essentials
+Let’s go!,בוא ניסה!,Bo nisa!,Everyday Essentials
+See you later.,נתראה אחר כך,Nitra’e achar kakh,Everyday Essentials

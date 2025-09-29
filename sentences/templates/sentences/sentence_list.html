@@ -1,0 +1,24 @@
+{% extends "sentences/base.html" %}
+{% block content %}
+<h2>Category: {{ category.name }}</h2>
+{% for s in sentences %}
+  <div style="margin-bottom: 18px;">
+    <p><strong>English:</strong> {{ s.english }}</p>
+    <p><strong>Hebrew:</strong> {{ s.hebrew }}</p>
+    <p><strong>Phonetic:</strong> {{ s.phonetic }}</p>
+
+    {% if s.audio %}
+      <!-- Hidden audio element -->
+      <audio id="audio-{{ s.id }}" src="{{ s.audio.url }}"></audio>
+
+      <!-- Play button icon (calls JS) -->
+      <button class="play-btn" onclick="document.getElementById('audio-{{ s.id }}').play()">▶</button>
+
+      <!-- Also provide download link -->
+      <a href="{{ s.audio.url }}" download>Download audio</a>
+    {% endif %}
+  </div>
+{% empty %}
+  <p>No sentences in this category yet.</p>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,49 @@
+{% extends "sentences/base.html" %}
+
+{% block title %}Language Sentences{% endblock %}
+
+{% block content %}
+<div style="display: flex;">
+    <!-- Left sidebar -->
+    <div style="width: 20%; padding: 10px; border-right: 1px solid #ccc;">
+        <h3>Categories</h3>
+        <ul>
+            {% for category in categories %}
+                <li>
+                    <a href="{% url 'sentences_by_category' category.id %}"
+                       {% if selected_category.id == category.id %} style="font-weight:bold;" {% endif %}>
+                        {{ category.name }}
+                    </a>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <!-- Right content -->
+    <div style="width: 80%; padding: 10px;">
+        <h3>{{ selected_category.name }}</h3>
+        <table border="1" cellpadding="5">
+            <tr>
+                <th>English</th>
+                <th>Hebrew</th>
+                <th>Phonetic</th>
+                <th>Audio</th>
+            </tr>
+            {% for sentence in sentences %}
+            <tr>
+                <td>{{ sentence.english }}</td>
+                <td>{{ sentence.hebrew }}</td>
+                <td>{{ sentence.phonetic }}</td>
+                <td>
+                    {% if sentence.audio %}
+                        <audio controls>
+                            <source src="{{ sentence.audio.url }}" type="audio/mpeg">
+                        </audio>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</div>
+{% endblock %}

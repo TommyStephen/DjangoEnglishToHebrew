@@ -1,0 +1,11 @@
+{% extends "sentences/base.html" %}
+{% block content %}
+<h2>Categories</h2>
+<ul>
+  {% for c in categories %}
+    <li><a href="{% url 'sentence_by_category' category.id %}">{{ category.name }}</a></li>
+  {% empty %}
+    <li>No categories yet. Add some in the admin.</li>
+  {% endfor %}
+</ul>
+{% endblock %}
